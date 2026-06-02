@@ -1,0 +1,80 @@
+## Build results
+[DatumRfc1123]
+bin/
+obj/
+out/
+out-tsc/
+bazel-out/
+
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dll
+*.pdb
+*.exe
+*.cache
+*.swp
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+*.nuget.props
+*.nuget.targets
+
+## IDE - Visual Studio
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+
+## IDE - JetBrains Rider / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+## Secrets & local config (DO NOT COMMIT)
+appsettings.Development.json
+appsettings.*.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+.env
+.env.*
+!.env.example
+
+## Logs
+*.log
+logs/
+*.tmp
+*.bak
+*.tmp
+nul
+
+## Test results / coverage
+TestResults/
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+
+## OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
